@@ -1,0 +1,5 @@
+=== Produtos da categoria GAMES ===
+Produto [nome=The Witcher, categoria=GAMES, preco=R$ 150.0]
+Produto [nome=FIFA, categoria=GAMES, preco=R$ 200.0]
+Patrimonio total: R$ 580.0
+Total em LIVROS: R$ 180.0
